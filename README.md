@@ -4,8 +4,8 @@
 
 ## 🔗 Preview
 
-- **登录:** https://fansai-data-login.vercel.app/login_redesign.html
-- **注册:** https://fansai-data-login.vercel.app/register_redesign.html
+- **登录:** https://fansai-login.vercel.app/login_redesign.html
+- **注册:** https://fansai-login.vercel.app/register_redesign.html
 
 ## 页面
 
